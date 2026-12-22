@@ -1,0 +1,5 @@
+/* Only what this app adds to y7.css. */
+.presets { margin-bottom: 18px; }
+.hint.wide { margin: 12px 0 14px; }
+.out { width: 100%; height: auto; background: #000; }
+.row output { width: 56px; }
